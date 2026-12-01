@@ -1,0 +1,63 @@
+{
+  "notes": "Unity values for the YourHappyPlace level 0 look. UE source values are in README.md. Edit here, then run VHSLab/Setup again.",
+  "camera": {
+    "verticalFov": 93.9,
+    "nearClip": 0.05,
+    "addHandheld": true
+  },
+  "sky": {
+    "hdriPath": "Assets/VHSLab/Sky/mud_road_puresky_2k.hdr",
+    "exposure": 1.0,
+    "rotation": 0.0,
+    "tint": [
+      0.4,
+      0.46,
+      0.54
+    ],
+    "ambientIntensity": 1.15,
+    "reflectionIntensity": 0.7,
+    "disableDirectionalLights": true,
+    "disableFog": true
+  },
+  "post": {
+    "postExposure": -1.15,
+    "contrast": 10.0,
+    "saturation": -10.0,
+    "colorFilter": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "gamma": 0.0,
+    "bloomThreshold": 0.7,
+    "bloomIntensity": 1.5,
+    "bloomScatter": 0.75,
+    "bloomDirtPath": "Assets/VHSLab/Textures/LensDirt_Procedural.png",
+    "bloomDirtIntensity": 1.5,
+    "chromaticAberration": 0.15,
+    "vignetteIntensity": 0.32,
+    "vignetteSmoothness": 0.4,
+    "filmGrainIntensity": 0.1,
+    "filmGrainResponse": 0.8,
+    "motionBlurIntensity": 0.6,
+    "motionBlurClamp": 0.15,
+    "dofEnabled": true,
+    "dofFocusDistance": 0.4,
+    "dofFocalLength": 10.5,
+    "dofAperture": 4.0
+  },
+  "vhs": {
+    "frameAspect": 1.4,
+    "lensIntensity": 0.3,
+    "lensAreaRadius": 1.0,
+    "lensAreaFalloff": 2.0,
+    "sharpenIntensity": 1.2,
+    "sharpenOffset": 4.0,
+    "sharpenBlend": 1.0,
+    "referenceHeight": 1080.0,
+    "clampMin": 0.052941176470588235,
+    "clampMax": 0.8,
+    "softenRadius": 3.0,
+    "edgeSoftness": 12.0
+  }
+}

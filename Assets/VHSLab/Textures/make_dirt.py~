@@ -1,0 +1,49 @@
+# Procedural lens dirt in the style of the game's lensDirt2 (dense grey haze, filled bokeh discs, hair streaks, specks)
+import numpy as np
+from PIL import Image, ImageFilter
+rng=np.random.default_rng(21); W,H=1920,1080
+yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
+def fbm(oct=6,base=4):
+    acc=np.zeros((H,W),np.float32); amp=1; tot=0
+    for o in range(oct):
+        f=base*2**o; g=rng.random((int(H/W*f)+2,f+2)).astype(np.float32)
+        im=np.asarray(Image.fromarray(g).resize((W,H),Image.BICUBIC)); acc+=amp*im; tot+=amp; amp*=0.55
+    return acc/tot
+haze=fbm(); haze=(haze-haze.min())/(np.ptp(haze))
+haze2=fbm(7,24); haze2=(haze2-haze2.min())/np.ptp(haze2)
+img=0.06+0.24*haze**1.2+0.10*haze2                                   # base haze
+# smears: large soft blobs
+for _ in range(18):
+    cx,cy=rng.uniform(0,W),rng.uniform(0,H); r=rng.uniform(80,260)
+    img+=rng.uniform(0.04,0.10)*np.exp(-((xx-cx)**2+(yy-cy)**2)/(2*r*r))
+# filled bokeh discs (out-of-focus dust)
+disc=np.zeros_like(img)
+for _ in range(200):
+    cx,cy=rng.uniform(0,W),rng.uniform(0,H); r=rng.choice([rng.uniform(6,16),rng.uniform(16,40),rng.uniform(40,70)],p=[0.55,0.35,0.10])
+    d=np.sqrt((xx-cx)**2+(yy-cy)**2)
+    edge=np.clip((r-d)/(r*0.25+2)+0.5,0,1)                       # soft edge
+    rim=np.exp(-((d-r*0.92)**2)/(2*(r*0.06+0.8)**2))*0.25 # faint brighter rim
+    disc+=(edge*(0.75+0.25*rng.random())+rim*edge)*rng.uniform(0.02,0.08)
+img+=disc
+# hair / scratch streaks
+streak=Image.new('L',(W,H),0)
+from PIL import ImageDraw
+dr=ImageDraw.Draw(streak)
+for _ in range(70):
+    x,y=rng.uniform(0,W),rng.uniform(0,H); ang=rng.uniform(-1.9,-1.2) if rng.random()<0.6 else rng.uniform(0,np.pi)
+    pts=[]; L=rng.uniform(40,320); n=12; curv=rng.normal(0,0.02)
+    for i in range(n):
+        pts.append((x,y)); x+=np.cos(ang)*L/n; y+=np.sin(ang)*L/n; ang+=curv*rng.normal(1,0.5)
+    dr.line(pts,fill=int(rng.uniform(40,140)),width=int(rng.integers(1,3)))
+streak=np.asarray(streak.filter(ImageFilter.GaussianBlur(2.5)),np.float32)/255
+img+=0.35*streak
+# bright specks
+for _ in range(12):
+    cx,cy=rng.uniform(0,W),rng.uniform(0,H); r=rng.uniform(1.2,4)
+    img+=rng.uniform(0.06,0.15)*np.exp(-((xx-cx)**2+(yy-cy)**2)/(2*r*r))
+img=np.asarray(Image.fromarray(np.clip(img,0,1)*255).convert('L').filter(ImageFilter.GaussianBlur(2.2)),np.float32)/255
+rgb=np.stack([img*0.97,img*1.0,img*0.99],-1)              # very slight green-cyan tint like the reference
+out=(np.clip(rgb,0,1)*255).astype(np.uint8)
+Image.fromarray(out).save('/mnt/user-data/outputs/VHSLab/Textures/LensDirt_Procedural.png')
+g=out.mean(2); print('mean',g.mean(),'p50',np.percentile(g,50),'p90',np.percentile(g,90),'p99',np.percentile(g,99),'max',g.max())
+Image.fromarray(out).resize((960,540)).save('ana/dirt_new_small.png')

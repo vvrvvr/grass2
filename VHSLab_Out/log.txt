@@ -1,0 +1,130 @@
+15:39:28 scene  path= dirty=True
+15:39:28   root Main Camera pos=(2.39, 3.52, 22.50) active=True
+15:39:28   root Global Volume pos=(0.00, 0.00, 0.00) active=True
+15:39:28   root Lights pos=(0.00, 0.00, 0.00) active=True
+15:39:28   root Geometry pos=(0.00, 0.00, 0.00) active=True
+15:39:28   root ProbeVolumePerSceneData pos=(0.00, 0.00, 0.00) active=True
+15:39:28   root House pos=(2.57, 0.00, -9.15) active=True
+15:39:28   camera Main Camera pos=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00) fov=26,99147
+15:39:28   light Directional Light Directional I=3,14159 on=True
+15:39:28   sceneview pos=(2.76, 6.23, 38.24) rot=(2.82, 171.10, 0.00)
+15:39:28   fog=True skybox=Default-Skybox ambient=Skybox
+15:39:28 unknown command savecopy Assets/VHSLab/Scenes/Backup_BeforeVHS.unity
+15:39:28 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\before_game.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:40:03 unknown command savecopy Assets/VHSLab/Scenes/Backup_BeforeVHS.unity
+15:41:23 savecopy Assets/VHSLab/Scenes/Backup_BeforeVHS.unity ok=True
+15:41:23 feature added to Assets/Settings/PC_Renderer.asset
+15:41:24 setup done for scene '' (scene not saved)
+15:41:25 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\after_game_v1.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:41:25 scene  path= dirty=True
+15:41:25   root Main Camera pos=(2.39, 3.52, 22.50) active=True
+15:41:25   root Global Volume pos=(0.00, 0.00, 0.00) active=True
+15:41:25   root Lights pos=(0.00, 0.00, 0.00) active=True
+15:41:25   root Geometry pos=(0.00, 0.00, 0.00) active=True
+15:41:25   root ProbeVolumePerSceneData pos=(0.00, 0.00, 0.00) active=True
+15:41:25   root House pos=(2.57, 0.00, -9.15) active=True
+15:41:25   root VHSLab pos=(0.00, 0.00, 0.00) active=True
+15:41:25   camera Main Camera pos=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00) fov=93,9
+15:41:25   light Directional Light Directional I=3,14159 on=False
+15:41:25   sceneview pos=(2.76, 6.23, 38.24) rot=(2.82, 171.10, 0.00)
+15:41:25   fog=False skybox=VHS_Sky ambient=Skybox
+15:43:32 profile updated from preset
+15:43:32 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v2.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:44:21 profile updated from preset
+15:44:21 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v3.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:44:21 cam set
+15:44:21 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v3b.png cam=(2.39, 1.70, 26.00) rot=(352.00, 200.00, 0.00)
+15:44:52 cam set
+15:44:52 savecopy Assets/VHSLab/Scenes/Street_VHS.unity ok=True
+15:45:28 profile updated from preset
+15:45:28 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v4.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:45:28 savecopy Assets/VHSLab/Scenes/Street_VHS.unity ok=True
+15:53:25 scene  path= dirty=True
+15:53:25   root Main Camera pos=(2.39, 3.52, 22.50) active=True
+15:53:25   root Global Volume pos=(0.00, 0.00, 0.00) active=True
+15:53:25   root Lights pos=(0.00, 0.00, 0.00) active=True
+15:53:25   root Geometry pos=(0.00, 0.00, 0.00) active=True
+15:53:25   root ProbeVolumePerSceneData pos=(0.00, 0.00, 0.00) active=True
+15:53:25   root House pos=(2.57, 0.00, -9.15) active=True
+15:53:25   root VHSLab pos=(0.00, 0.00, 0.00) active=True
+15:53:25   camera Main Camera pos=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00) fov=93,9
+15:53:25   light Directional Light Directional I=3,14159 on=False
+15:53:25   sceneview pos=(2.76, 6.23, 38.24) rot=(2.82, 171.10, 0.00)
+15:53:25   fog=False skybox=VHS_Sky ambient=Skybox
+15:53:25 profile updated from preset
+15:53:25 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v5.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:56:35 profile updated from preset
+15:56:35 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v6.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:56:35 savecopy Assets/VHSLab/Scenes/Street_VHS.unity ok=True
+15:58:45 console entries: 0
+15:58:57 profile updated from preset
+15:58:57 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v7.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+15:58:58 savecopy Assets/VHSLab/Scenes/Street_VHS.unity ok=True
+15:58:58 console entries: 1
+15:58:58   [12714240] ArgumentException: Invalid path | System.IO.Path.GetDirectoryName (System.String path) (at <db045c4849ad4c36bb6b9cfb15ebcb3e>:0) | UnityEditor.SceneTemplate.SceneTemplateService.HandleSceneSave (UnityEngine.SceneManagement.Scene scene) (at <9b7e6aae97094cf98936c6ace4a787f4>:0) | UnityEditor.SceneTemplate.SceneTemplateService.OnSceneSaved (UnityEngine.SceneManagement.Scene scene) (at <9b7e6aae97094cf98936c6ace4a787f4>:0) | UnityEditor.SceneManagement.EditorSceneManager.Internal_SceneSaved (UnityEngine.SceneManagement.Scene scene) (at <95a04f4d54ad41b1bfe3efec34cb0493>:0) | UnityEditor.SceneManagement.EditorSceneManager:SaveScene(Scene, String, Boolean)
+16:02:45 profile updated from preset
+16:02:45 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v8.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+16:03:15 profile updated from preset
+16:03:15 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v9.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+16:05:45 scene  path= dirty=True
+16:05:45   root Main Camera pos=(2.39, 3.52, 22.50) active=True
+16:05:45   root Global Volume pos=(0.00, 0.00, 0.00) active=True
+16:05:45   root Lights pos=(0.00, 0.00, 0.00) active=True
+16:05:45   root Geometry pos=(0.00, 0.00, 0.00) active=True
+16:05:45   root ProbeVolumePerSceneData pos=(0.00, 0.00, 0.00) active=True
+16:05:45   root House pos=(2.57, 0.00, -9.15) active=True
+16:05:45   root VHSLab pos=(0.00, 0.00, 0.00) active=True
+16:05:45   camera Main Camera pos=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00) fov=93,9
+16:05:45   light Directional Light Directional I=3,14159 on=False
+16:05:45   sceneview pos=(0.56, 1.32, 15.20) rot=(358.83, 183.06, 0.00)
+16:05:45   fog=False skybox=VHS_Sky ambient=Skybox
+16:05:45 profile updated from preset
+16:05:45 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v10.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+16:06:28 profile updated from preset
+16:07:27 profile updated from preset
+16:07:27 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v11.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+16:07:54 profile updated from preset
+16:07:54 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\v12.png cam=(2.39, 3.52, 22.50) rot=(0.00, 180.00, 0.00)
+16:42:44 feature already on PC_Renderer
+16:42:44 setup done for scene 'Gass' (scene not saved)
+16:58:18 console entries: 0
+16:59:31 console entries: 0
+16:59:31 scene Gass path=Assets/Scenes/Gass.unity dirty=False
+16:59:31   root Main Camera pos=(0.00, 1.00, -10.00) active=True
+16:59:31   root Directional Light pos=(0.00, 3.00, 0.00) active=True
+16:59:31   root Global Volume pos=(0.00, 0.00, 0.00) active=True
+16:59:31   root VHSLab pos=(0.00, 0.00, 0.00) active=True
+16:59:31   root House pos=(-25.50, 0.00, 57.40) active=True
+16:59:31   camera Main Camera pos=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00) fov=93,9
+16:59:31   light Directional Light Directional I=2 on=False
+16:59:31   sceneview pos=(-21.01, 62.34, 18.97) rot=(47.65, 125.44, 0.00)
+16:59:31   fog=False skybox=VHS_Sky ambient=Skybox
+16:59:31 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f0_nofog.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
+16:59:31 fog feature added to Assets/Settings/PC_Renderer.asset
+16:59:31 fog setup done (new override with starting values)
+16:59:32 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f1.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
+16:59:32 console entries: 0
+17:00:24 fogset enabled 0
+17:00:24 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f_lightonly.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
+17:00:24 fogset enabled 1
+17:01:16 fog feature already on PC_Renderer
+17:01:16 fog setup done (existing override kept)
+17:01:16 fogset enabled 0
+17:01:16 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f_lightonly2.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
+17:01:16 fogset enabled 1
+17:01:16 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f2.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
+17:01:16 console entries: 0
+17:01:46 fogset light.intensity 4
+17:01:46 fogset density 0.6
+17:01:46 fogset attenuationDistance 35
+17:01:46 fogset scattering 0.5
+17:01:46 fogset maximumHeight 20
+17:01:46 fogset distance 150
+17:01:47 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f3.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
+17:02:11 fogset light.intensity 2
+17:02:11 fogset density 0.4
+17:02:11 fogset attenuationDistance 60
+17:02:11 fogset scattering 0.35
+17:02:11 fogset maximumHeight 9
+17:02:11 fogset distance 120
+17:02:12 captured C:\WORK\Unity\projects\repos\grass2\VHSLab_Out\f4.png cam=(0.00, 1.00, -10.00) rot=(0.00, 0.00, 0.00)
